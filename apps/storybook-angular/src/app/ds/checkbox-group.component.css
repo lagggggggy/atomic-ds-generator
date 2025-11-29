@@ -1,0 +1,33 @@
+.fieldset {
+  border: none;
+  padding: 0;
+  margin: 0;
+  font-family: var(--ds-fontFamily);
+}
+
+.legend {
+  font-size: var(--ds-fontSizeSm);
+  font-weight: var(--ds-fontWeightBold);
+  color: var(--ds-text);
+  margin-bottom: var(--ds-spacingUnit);
+}
+
+.group {
+  display: flex;
+  gap: calc(var(--ds-spacingUnit) * 2);
+}
+
+.vertical {
+  flex-direction: column;
+}
+
+.horizontal {
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+.error {
+  margin-top: var(--ds-spacingUnit);
+  font-size: var(--ds-fontSizeSm);
+  color: var(--ds-error);
+}

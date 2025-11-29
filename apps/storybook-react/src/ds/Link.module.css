@@ -1,0 +1,26 @@
+.link {
+  font-family: var(--ds-fontFamily);
+  color: var(--ds-primary);
+  text-decoration: none;
+  transition: color 0.2s;
+  cursor: pointer;
+}
+
+.link:hover {
+  color: var(--ds-primaryHover);
+}
+
+.link:focus-visible {
+  outline: 2px solid var(--ds-primary);
+  outline-offset: 2px;
+  border-radius: var(--ds-borderRadiusSmall);
+}
+
+.underline {
+  text-decoration: underline;
+}
+
+.external::after {
+  content: ' ↗';
+  font-size: 0.875em;
+}

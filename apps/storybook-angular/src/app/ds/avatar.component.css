@@ -1,0 +1,58 @@
+.avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  overflow: hidden;
+  background-color: var(--ds-surface);
+  color: var(--ds-text);
+  font-family: var(--ds-fontFamily);
+  font-weight: var(--ds-fontWeightBold);
+  position: relative;
+}
+
+.sm {
+  width: 2rem;
+  height: 2rem;
+  font-size: var(--ds-fontSizeSm);
+}
+
+.md {
+  width: 3rem;
+  height: 3rem;
+  font-size: var(--ds-fontSizeMd);
+}
+
+.lg {
+  width: 4rem;
+  height: 4rem;
+  font-size: var(--ds-fontSizeLg);
+}
+
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.status {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 25%;
+  height: 25%;
+  border-radius: 50%;
+  border: 2px solid var(--ds-background);
+}
+
+.online {
+  background-color: #10b981;
+}
+
+.offline {
+  background-color: #6b7280;
+}
+
+.busy {
+  background-color: #ef4444;
+}

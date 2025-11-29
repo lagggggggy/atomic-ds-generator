@@ -1,0 +1,14 @@
+{
+    "name": "@atomic/tokens",
+    "version": "0.0.1",
+    "type": "module",
+    "main": "./src/index.ts",
+    "scripts": {
+        "test": "vitest run",
+        "test:watch": "vitest",
+        "test:coverage": "vitest run --coverage"
+    },
+    "devDependencies": {
+        "typescript": "^5.0.0"
+    }
+}

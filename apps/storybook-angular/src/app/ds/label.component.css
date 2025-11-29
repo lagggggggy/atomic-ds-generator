@@ -1,0 +1,13 @@
+.label {
+  display: inline-block;
+  font-family: var(--ds-fontFamily);
+  font-size: var(--ds-fontSizeSm);
+  font-weight: var(--ds-fontWeightBold);
+  color: var(--ds-text);
+  margin-bottom: calc(var(--ds-spacingUnit) * 1);
+}
+
+.required {
+  color: var(--ds-error);
+  margin-left: calc(var(--ds-spacingUnit) * 0.5);
+}

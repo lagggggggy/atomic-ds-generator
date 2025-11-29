@@ -1,0 +1,826 @@
+{
+  "$description": "Design tokens exported from Atomic Design System Generator",
+  "colors": {
+    "$description": "Brand color palettes with 50-900 shades",
+    "primary": {
+      "50": {
+        "$value": "#eff6ff",
+        "$type": "color"
+      },
+      "100": {
+        "$value": "#dbeafe",
+        "$type": "color"
+      },
+      "200": {
+        "$value": "#bfdbfe",
+        "$type": "color"
+      },
+      "300": {
+        "$value": "#93c5fd",
+        "$type": "color"
+      },
+      "400": {
+        "$value": "#60a5fa",
+        "$type": "color"
+      },
+      "500": {
+        "$value": "#3b82f6",
+        "$type": "color"
+      },
+      "600": {
+        "$value": "#2563eb",
+        "$type": "color"
+      },
+      "700": {
+        "$value": "#1d4ed8",
+        "$type": "color"
+      },
+      "800": {
+        "$value": "#1e40af",
+        "$type": "color"
+      },
+      "900": {
+        "$value": "#1e3a8a",
+        "$type": "color"
+      }
+    },
+    "secondary": {
+      "50": {
+        "$value": "#f8fafc",
+        "$type": "color"
+      },
+      "100": {
+        "$value": "#f1f5f9",
+        "$type": "color"
+      },
+      "200": {
+        "$value": "#e2e8f0",
+        "$type": "color"
+      },
+      "300": {
+        "$value": "#cbd5e1",
+        "$type": "color"
+      },
+      "400": {
+        "$value": "#94a3b8",
+        "$type": "color"
+      },
+      "500": {
+        "$value": "#64748b",
+        "$type": "color"
+      },
+      "600": {
+        "$value": "#475569",
+        "$type": "color"
+      },
+      "700": {
+        "$value": "#334155",
+        "$type": "color"
+      },
+      "800": {
+        "$value": "#1e293b",
+        "$type": "color"
+      },
+      "900": {
+        "$value": "#0f172a",
+        "$type": "color"
+      }
+    },
+    "neutral": {
+      "50": {
+        "$value": "#fafafa",
+        "$type": "color"
+      },
+      "100": {
+        "$value": "#f4f4f5",
+        "$type": "color"
+      },
+      "200": {
+        "$value": "#e4e4e7",
+        "$type": "color"
+      },
+      "300": {
+        "$value": "#d4d4d8",
+        "$type": "color"
+      },
+      "400": {
+        "$value": "#a1a1aa",
+        "$type": "color"
+      },
+      "500": {
+        "$value": "#71717a",
+        "$type": "color"
+      },
+      "600": {
+        "$value": "#52525b",
+        "$type": "color"
+      },
+      "700": {
+        "$value": "#3f3f46",
+        "$type": "color"
+      },
+      "800": {
+        "$value": "#27272a",
+        "$type": "color"
+      },
+      "900": {
+        "$value": "#18181b",
+        "$type": "color"
+      }
+    },
+    "success": {
+      "50": {
+        "$value": "#f0fdf4",
+        "$type": "color"
+      },
+      "100": {
+        "$value": "#dcfce7",
+        "$type": "color"
+      },
+      "200": {
+        "$value": "#bbf7d0",
+        "$type": "color"
+      },
+      "300": {
+        "$value": "#86efac",
+        "$type": "color"
+      },
+      "400": {
+        "$value": "#4ade80",
+        "$type": "color"
+      },
+      "500": {
+        "$value": "#22c55e",
+        "$type": "color"
+      },
+      "600": {
+        "$value": "#16a34a",
+        "$type": "color"
+      },
+      "700": {
+        "$value": "#15803d",
+        "$type": "color"
+      },
+      "800": {
+        "$value": "#166534",
+        "$type": "color"
+      },
+      "900": {
+        "$value": "#14532d",
+        "$type": "color"
+      }
+    },
+    "warning": {
+      "50": {
+        "$value": "#fffbeb",
+        "$type": "color"
+      },
+      "100": {
+        "$value": "#fef3c7",
+        "$type": "color"
+      },
+      "200": {
+        "$value": "#fde68a",
+        "$type": "color"
+      },
+      "300": {
+        "$value": "#fcd34d",
+        "$type": "color"
+      },
+      "400": {
+        "$value": "#fbbf24",
+        "$type": "color"
+      },
+      "500": {
+        "$value": "#f59e0b",
+        "$type": "color"
+      },
+      "600": {
+        "$value": "#d97706",
+        "$type": "color"
+      },
+      "700": {
+        "$value": "#b45309",
+        "$type": "color"
+      },
+      "800": {
+        "$value": "#92400e",
+        "$type": "color"
+      },
+      "900": {
+        "$value": "#78350f",
+        "$type": "color"
+      }
+    },
+    "error": {
+      "50": {
+        "$value": "#fef2f2",
+        "$type": "color"
+      },
+      "100": {
+        "$value": "#fee2e2",
+        "$type": "color"
+      },
+      "200": {
+        "$value": "#fecaca",
+        "$type": "color"
+      },
+      "300": {
+        "$value": "#fca5a5",
+        "$type": "color"
+      },
+      "400": {
+        "$value": "#f87171",
+        "$type": "color"
+      },
+      "500": {
+        "$value": "#ef4444",
+        "$type": "color"
+      },
+      "600": {
+        "$value": "#dc2626",
+        "$type": "color"
+      },
+      "700": {
+        "$value": "#b91c1c",
+        "$type": "color"
+      },
+      "800": {
+        "$value": "#991b1b",
+        "$type": "color"
+      },
+      "900": {
+        "$value": "#7f1d1d",
+        "$type": "color"
+      }
+    },
+    "info": {
+      "50": {
+        "$value": "#ecfeff",
+        "$type": "color"
+      },
+      "100": {
+        "$value": "#cffafe",
+        "$type": "color"
+      },
+      "200": {
+        "$value": "#a5f3fc",
+        "$type": "color"
+      },
+      "300": {
+        "$value": "#67e8f9",
+        "$type": "color"
+      },
+      "400": {
+        "$value": "#22d3ee",
+        "$type": "color"
+      },
+      "500": {
+        "$value": "#06b6d4",
+        "$type": "color"
+      },
+      "600": {
+        "$value": "#0891b2",
+        "$type": "color"
+      },
+      "700": {
+        "$value": "#0e7490",
+        "$type": "color"
+      },
+      "800": {
+        "$value": "#155e75",
+        "$type": "color"
+      },
+      "900": {
+        "$value": "#164e63",
+        "$type": "color"
+      }
+    }
+  },
+  "semantic": {
+    "$description": "Semantic color tokens for specific UI purposes",
+    "background": {
+      "primary": {
+        "$value": "#ffffff",
+        "$type": "color"
+      },
+      "secondary": {
+        "$value": "#f8fafc",
+        "$type": "color"
+      },
+      "tertiary": {
+        "$value": "#f1f5f9",
+        "$type": "color"
+      },
+      "inverse": {
+        "$value": "#0f172a",
+        "$type": "color"
+      }
+    },
+    "text": {
+      "primary": {
+        "$value": "#0f172a",
+        "$type": "color"
+      },
+      "secondary": {
+        "$value": "#64748b",
+        "$type": "color"
+      },
+      "tertiary": {
+        "$value": "#94a3b8",
+        "$type": "color"
+      },
+      "inverse": {
+        "$value": "#ffffff",
+        "$type": "color"
+      },
+      "link": {
+        "$value": "#3b82f6",
+        "$type": "color"
+      },
+      "linkHover": {
+        "$value": "#2563eb",
+        "$type": "color"
+      }
+    },
+    "border": {
+      "default": {
+        "$value": "#e2e8f0",
+        "$type": "color"
+      },
+      "hover": {
+        "$value": "#cbd5e1",
+        "$type": "color"
+      },
+      "focus": {
+        "$value": "#3b82f6",
+        "$type": "color"
+      },
+      "error": {
+        "$value": "#ef4444",
+        "$type": "color"
+      }
+    },
+    "state": {
+      "success": {
+        "$value": "#22c55e",
+        "$type": "color"
+      },
+      "warning": {
+        "$value": "#f59e0b",
+        "$type": "color"
+      },
+      "error": {
+        "$value": "#ef4444",
+        "$type": "color"
+      },
+      "info": {
+        "$value": "#06b6d4",
+        "$type": "color"
+      }
+    }
+  },
+  "typography": {
+    "$description": "Typography tokens",
+    "fontFamily": {
+      "sans": {
+        "$value": [
+          "Inter",
+          "system-ui",
+          "-apple-system",
+          "BlinkMacSystemFont",
+          "Segoe UI",
+          "Roboto",
+          "sans-serif"
+        ],
+        "$type": "fontFamily"
+      },
+      "serif": {
+        "$value": [
+          "Georgia",
+          "Cambria",
+          "Times New Roman",
+          "Times",
+          "serif"
+        ],
+        "$type": "fontFamily"
+      },
+      "mono": {
+        "$value": [
+          "Fira Code",
+          "Courier New",
+          "Courier",
+          "monospace"
+        ],
+        "$type": "fontFamily"
+      }
+    },
+    "fontSize": {
+      "xs": {
+        "$value": {
+          "value": 0.75,
+          "unit": "rem"
+        },
+        "$type": "dimension"
+      },
+      "sm": {
+        "$value": {
+          "value": 0.875,
+          "unit": "rem"
+        },
+        "$type": "dimension"
+      },
+      "md": {
+        "$value": {
+          "value": 1,
+          "unit": "rem"
+        },
+        "$type": "dimension"
+      },
+      "lg": {
+        "$value": {
+          "value": 1.125,
+          "unit": "rem"
+        },
+        "$type": "dimension"
+      },
+      "xl": {
+        "$value": {
+          "value": 1.25,
+          "unit": "rem"
+        },
+        "$type": "dimension"
+      },
+      "2xl": {
+        "$value": {
+          "value": 1.5,
+          "unit": "rem"
+        },
+        "$type": "dimension"
+      },
+      "3xl": {
+        "$value": {
+          "value": 1.875,
+          "unit": "rem"
+        },
+        "$type": "dimension"
+      },
+      "4xl": {
+        "$value": {
+          "value": 2.25,
+          "unit": "rem"
+        },
+        "$type": "dimension"
+      }
+    },
+    "fontWeight": {
+      "light": {
+        "$value": "300",
+        "$type": "fontWeight"
+      },
+      "normal": {
+        "$value": "400",
+        "$type": "fontWeight"
+      },
+      "medium": {
+        "$value": "500",
+        "$type": "fontWeight"
+      },
+      "semibold": {
+        "$value": "600",
+        "$type": "fontWeight"
+      },
+      "bold": {
+        "$value": "700",
+        "$type": "fontWeight"
+      }
+    },
+    "lineHeight": {
+      "tight": {
+        "$value": 1.25,
+        "$type": "number"
+      },
+      "normal": {
+        "$value": 1.5,
+        "$type": "number"
+      },
+      "relaxed": {
+        "$value": 1.75,
+        "$type": "number"
+      }
+    },
+    "letterSpacing": {
+      "tight": {
+        "$value": "-0.025em",
+        "$type": "dimension"
+      },
+      "normal": {
+        "$value": "0",
+        "$type": "dimension"
+      },
+      "wide": {
+        "$value": "0.025em",
+        "$type": "dimension"
+      }
+    }
+  },
+  "spacing": {
+    "1": {
+      "$value": {
+        "value": 0.25,
+        "unit": "rem"
+      },
+      "$type": "dimension"
+    },
+    "2": {
+      "$value": {
+        "value": 0.5,
+        "unit": "rem"
+      },
+      "$type": "dimension"
+    },
+    "3": {
+      "$value": {
+        "value": 0.75,
+        "unit": "rem"
+      },
+      "$type": "dimension"
+    },
+    "4": {
+      "$value": {
+        "value": 1,
+        "unit": "rem"
+      },
+      "$type": "dimension"
+    },
+    "5": {
+      "$value": {
+        "value": 1.25,
+        "unit": "rem"
+      },
+      "$type": "dimension"
+    },
+    "6": {
+      "$value": {
+        "value": 1.5,
+        "unit": "rem"
+      },
+      "$type": "dimension"
+    },
+    "8": {
+      "$value": {
+        "value": 2,
+        "unit": "rem"
+      },
+      "$type": "dimension"
+    },
+    "10": {
+      "$value": {
+        "value": 2.5,
+        "unit": "rem"
+      },
+      "$type": "dimension"
+    },
+    "12": {
+      "$value": {
+        "value": 3,
+        "unit": "rem"
+      },
+      "$type": "dimension"
+    },
+    "16": {
+      "$value": {
+        "value": 4,
+        "unit": "rem"
+      },
+      "$type": "dimension"
+    },
+    "20": {
+      "$value": {
+        "value": 5,
+        "unit": "rem"
+      },
+      "$type": "dimension"
+    },
+    "24": {
+      "$value": {
+        "value": 6,
+        "unit": "rem"
+      },
+      "$type": "dimension"
+    },
+    "$description": "Spacing scale tokens"
+  },
+  "border": {
+    "$description": "Border tokens",
+    "width": {
+      "thin": {
+        "$value": {
+          "value": 1,
+          "unit": "px"
+        },
+        "$type": "dimension"
+      },
+      "medium": {
+        "$value": {
+          "value": 2,
+          "unit": "px"
+        },
+        "$type": "dimension"
+      },
+      "thick": {
+        "$value": {
+          "value": 4,
+          "unit": "px"
+        },
+        "$type": "dimension"
+      }
+    },
+    "radius": {
+      "sm": {
+        "$value": {
+          "value": 0.125,
+          "unit": "rem"
+        },
+        "$type": "dimension"
+      },
+      "md": {
+        "$value": {
+          "value": 0.375,
+          "unit": "rem"
+        },
+        "$type": "dimension"
+      },
+      "lg": {
+        "$value": {
+          "value": 0.5,
+          "unit": "rem"
+        },
+        "$type": "dimension"
+      },
+      "xl": {
+        "$value": {
+          "value": 0.75,
+          "unit": "rem"
+        },
+        "$type": "dimension"
+      },
+      "2xl": {
+        "$value": {
+          "value": 1,
+          "unit": "rem"
+        },
+        "$type": "dimension"
+      },
+      "full": {
+        "$value": {
+          "value": 9999,
+          "unit": "px"
+        },
+        "$type": "dimension"
+      }
+    }
+  },
+  "shadow": {
+    "$description": "Shadow tokens",
+    "none": {
+      "$value": "none",
+      "$type": "shadow"
+    },
+    "sm": {
+      "$value": "0 1px 2px 0 rgb(0 0 0 / 0.05)",
+      "$type": "shadow"
+    },
+    "md": {
+      "$value": "0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1)",
+      "$type": "shadow"
+    },
+    "lg": {
+      "$value": "0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1)",
+      "$type": "shadow"
+    },
+    "xl": {
+      "$value": "0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1)",
+      "$type": "shadow"
+    },
+    "2xl": {
+      "$value": "0 25px 50px -12px rgb(0 0 0 / 0.25)",
+      "$type": "shadow"
+    },
+    "inner": {
+      "$value": "inset 0 2px 4px 0 rgb(0 0 0 / 0.05)",
+      "$type": "shadow"
+    }
+  },
+  "breakpoint": {
+    "$description": "Responsive breakpoint tokens",
+    "sm": {
+      "$value": {
+        "value": 640,
+        "unit": "px"
+      },
+      "$type": "dimension"
+    },
+    "md": {
+      "$value": {
+        "value": 768,
+        "unit": "px"
+      },
+      "$type": "dimension"
+    },
+    "lg": {
+      "$value": {
+        "value": 1024,
+        "unit": "px"
+      },
+      "$type": "dimension"
+    },
+    "xl": {
+      "$value": {
+        "value": 1280,
+        "unit": "px"
+      },
+      "$type": "dimension"
+    },
+    "2xl": {
+      "$value": {
+        "value": 1536,
+        "unit": "px"
+      },
+      "$type": "dimension"
+    }
+  },
+  "animation": {
+    "$description": "Animation tokens",
+    "duration": {
+      "fast": {
+        "$value": "150ms",
+        "$type": "duration"
+      },
+      "normal": {
+        "$value": "300ms",
+        "$type": "duration"
+      },
+      "slow": {
+        "$value": "500ms",
+        "$type": "duration"
+      }
+    },
+    "easing": {
+      "linear": {
+        "$value": "linear",
+        "$type": "cubicBezier"
+      },
+      "easeIn": {
+        "$value": [
+          0.4,
+          0,
+          1,
+          1
+        ],
+        "$type": "cubicBezier"
+      },
+      "easeOut": {
+        "$value": [
+          0,
+          0,
+          0.2,
+          1
+        ],
+        "$type": "cubicBezier"
+      },
+      "easeInOut": {
+        "$value": [
+          0.4,
+          0,
+          0.2,
+          1
+        ],
+        "$type": "cubicBezier"
+      }
+    }
+  },
+  "zIndex": {
+    "$description": "Z-index layering tokens",
+    "dropdown": {
+      "$value": 1000,
+      "$type": "number"
+    },
+    "sticky": {
+      "$value": 1100,
+      "$type": "number"
+    },
+    "modal": {
+      "$value": 1200,
+      "$type": "number"
+    },
+    "popover": {
+      "$value": 1300,
+      "$type": "number"
+    },
+    "tooltip": {
+      "$value": 1400,
+      "$type": "number"
+    }
+  }
+}

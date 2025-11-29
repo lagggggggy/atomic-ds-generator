@@ -1,0 +1,27 @@
+.container {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(var(--ds-spacingUnit) * 2);
+  font-family: var(--ds-fontFamily);
+  cursor: pointer;
+}
+
+.container.disabled {
+  opacity: 0.5;
+  pointer-events: none;
+  cursor: not-allowed;
+}
+
+.input {
+  appearance: auto;
+  -webkit-appearance: auto;
+  accent-color: var(--ds-primary);
+  width: 1.25rem;
+  height: 1.25rem;
+  cursor: pointer;
+}
+
+.label {
+  font-size: var(--ds-fontSizeMd);
+  color: var(--ds-text);
+}
